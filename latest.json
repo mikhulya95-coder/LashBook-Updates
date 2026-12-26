@@ -1,7 +1,7 @@
 {
-  "versionCode": 268,
+  "versionCode": 269,
   "versionName": "2.4",
-  "apkUrl": "https://github.com/mikhulya95-coder/LashBook-Updates/releases/download/v2.4-268/app-release.apk",
-  "sha256": "ab7e02c314156e3a8fcf84070745d180bcd0eedda43f63da80ea68202f24acc2",
+  "apkUrl": "https://github.com/mikhulya95-coder/LashBook-Updates/releases/download/v2.4-269/app-release.apk",
+  "sha256": "5693258071fc4b0c388eca36bd8675aed01d02f429cb1be916aa68b9841a9b33",
   "releaseNotes": "Официальное обновление LashBook. Записи, клиенты и цены сохраняются."
 }
